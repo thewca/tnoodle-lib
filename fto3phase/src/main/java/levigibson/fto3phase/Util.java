@@ -299,6 +299,12 @@ class Util {
      * @return a ^ b
      */
     public static int pow(int a, int b){
-        return (int) Math.pow(a, b);
+        int result = 1;
+
+        for (int i = 0; i < b; i++) {
+            result *= a;
+        }
+
+        return result;
     }
 }
